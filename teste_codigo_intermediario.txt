@@ -1,0 +1,15 @@
+a = 10
+t1 = a + 5
+t2 = t1 * 2
+b = t2
+t3 = b > 20
+if False t3 goto L1
+t4 = float(b)
+t5 = t4 / 2.5
+resultado = t5
+goto L2
+L1:
+t6 = a - 1
+t7 = float(t6)
+resultado = t7
+L2:
